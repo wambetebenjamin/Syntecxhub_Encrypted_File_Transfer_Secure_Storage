@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+storage/
+certs/
+restored_*.txt
+test.txt
+.env
